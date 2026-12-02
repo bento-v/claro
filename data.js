@@ -393,7 +393,7 @@ el taller|the workshop; the studio
 volverse|to become`);
   const sources=[
     {title:'PE and Chapter 1: publisher practice packet',url:'https://resources.finalsite.net/images/v1780506524/nazareth/m0jpdkmhgv3qhmhcwspl/HSpanish3Summer.pdf',note:'School-hosted Pearson worksheets explicitly reference PE pp. 3, 5, 7, 12 and Chapter 1 preterite review. Worksheet page numbers differ from textbook page numbers.'},
-    {title:'Teacher archive with textbook page images',url:'https://spanishwilding.weebly.com/iii-a1.html',note:'Links and images for PE pp. 5, 7, 12, plus Chapter 1 assignments and Chapter 2 review. This is an archived class, not Sra. Ortega’s current class.'},
+    {title:'Teacher archive with textbook page images',url:'https://spanishwilding.weebly.com/iii-a1.html',note:'Links and images for PE pp. 5, 7, 12, plus Chapter 1 assignments and Chapter 2 review. This is an archived class; compare its material with your own class assignments.'},
     {title:'Preterite vs. imperfect · textbook p. 76 companion',url:'https://srasebastian.weebly.com/uploads/1/0/4/3/10431421/2-1_guided_wb_60-s.pdf',note:'Publisher guided practice matching the tense-contrast topic.'},
     {title:'Chapter 2 review: estar + participle · p. 79',url:'https://senoritavillamil.weebly.com/uploads/2/3/3/1/23317078/unit_2_review_packet.pdf',note:'Publisher worksheets hosted by a teacher; includes participle formation and agreement.'},
     {title:'Chapter 2: ser/estar · p. 88',url:'https://spanishwilding.weebly.com/uploads/1/6/6/0/16601886/gua-de-estudio-unidad-2-revisada.pdf',note:'Chapter 2 review packet including publisher ser/estar practice.'},
